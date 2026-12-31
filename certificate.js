@@ -70,7 +70,8 @@ document.addEventListener("DOMContentLoaded", function () {
     setupCheckbox("award-box-qa-iniciando", "#certificado-qa-iniciando");
     setupCheckbox("award-box-qa-conc-api", "#certificado-qa-conc-api");
     setupCheckbox("award-box-qa-js-api", "#certificado-qa-js-api");
-    
+    setupCheckbox("award-box-qa-cypress", "#certificado-qa-cypress");
+
     /* ========================
        TÉCNICO
     ======================== */
@@ -97,6 +98,7 @@ document.addEventListener("DOMContentLoaded", function () {
        Cerficações e pós
     ======================== */
 
+    setupCheckbox("award-box-ITIL", "#certificado-ITIL");
     setupCheckbox("award-box-pos", "#certificado-pos");
     setupCheckbox("award-box-AZ900", "#certificado-AZ900");
     setupCheckbox("award-box-MS900", "#certificado-MS900");
@@ -114,7 +116,7 @@ document.addEventListener("DOMContentLoaded", function () {
     setupCheckbox("award-box-etica", "#certificado-etica");
     setupCheckbox("award-box-serviço", "#certificado-serviço");
     setupCheckbox("award-box-projeto", "#certificado-projeto");
-    setupCheckbox("award-box-carreira", "#certificado-carreira");
+    setupCheckbox("award-box-suporte", "#certificado-suporte");
     setupCheckbox("award-box-tempo", "#certificado-tempo");
     setupCheckbox("award-box-institucional", "#certificado-institucional");
     setupCheckbox("award-box-lgpd", "#certificado-lgpd");
